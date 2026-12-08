@@ -11,7 +11,7 @@ window.DESCARGAS = {
   fecha: "Diciembre 2026",
   pc: {
     disponible: true,
-    url: "/descargas/NocheDeCampeones-Windows.zip",
+    url: "https://github.com/esneidermoo19/pagina-web/releases/download/v1.0.0/NocheDeCampeones-Windows.zip",
     tamano: "45 MB",
   },
   android: {
