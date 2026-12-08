@@ -14,5 +14,5 @@ window.DESCARGAS = {
     url: "https://github.com/esneidermoo19/pagina-web/releases/download/v1.0.0/NocheDeCampeones-Windows.zip",
     tamano: "45 MB",
   },
-  android: { disponible: true, url: "https://github.com/esneidermoo19/pagina-web/releases/download/v1.0.0/NocheDeCampeones.apk", tamano: "36 MB" },
+  android: { disponible: true, url: "/descargas/NocheDeCampeones.apk", tamano: "36 MB" },
 };
