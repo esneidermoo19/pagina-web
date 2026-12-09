@@ -11,7 +11,7 @@ RUN mkdir -p /usr/share/nginx/html/descargas
 
 # El APK se sirve desde este servidor (enlace fijo y descargas reanudables en el móvil);
 # se toma de la release de GitHub al construir la imagen.
-ADD https://github.com/esneidermoo19/pagina-web/releases/download/v1.0.0/NocheDeCampeones.apk /usr/share/nginx/html/descargas/NocheDeCampeones.apk
+ADD https://github.com/esneidermoo19/pagina-web/releases/download/v1.0.1/NocheDeCampeones.apk /usr/share/nginx/html/descargas/NocheDeCampeones.apk
 RUN chmod 644 /usr/share/nginx/html/descargas/*.apk
 
 EXPOSE 80

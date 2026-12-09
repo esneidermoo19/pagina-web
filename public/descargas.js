@@ -7,11 +7,11 @@
 //     "https://github.com/USUARIO/REPO/releases/download/v1.0.0/NocheDeCampeones-Windows.zip"
 // disponible: false muestra el botón como "Próximamente".
 window.DESCARGAS = {
-  version: "1.0.0",
+  version: "1.0.1",
   fecha: "Diciembre 2026",
   pc: {
     disponible: true,
-    url: "https://github.com/esneidermoo19/pagina-web/releases/download/v1.0.0/NocheDeCampeones-Windows.zip",
+    url: "https://github.com/esneidermoo19/pagina-web/releases/download/v1.0.1/NocheDeCampeones-Windows.zip",
     tamano: "45 MB",
   },
   android: { disponible: true, url: "/descargas/NocheDeCampeones.apk", tamano: "36 MB" },
